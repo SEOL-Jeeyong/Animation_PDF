@@ -1,0 +1,21 @@
+# 가상환경 및 캐시
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# 빌드 및 패키징 산출물
+build/
+dist/
+*.spec
+
+# 임시 및 테스트 출력물
+tmp/
+*.tmp
+~$*.pptx
